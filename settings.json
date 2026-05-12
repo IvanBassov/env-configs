@@ -1,0 +1,49 @@
+{
+    // Use the default light theme across the workbench.
+    "workbench.colorTheme": "Default Light+",
+
+    // Start without the welcome page when opening VS Code.
+    "workbench.startupEditor": "none",
+
+    // Disable hot exit so dirty files must be saved explicitly.
+    "files.hotExit": "off",
+
+    // Turn off automatic updates; require manual installs.
+    "update.mode": "manual",
+
+    // Hide the minimap overview pane.
+    "editor.minimap.enabled": false,
+
+    // Open files from untrusted folders in restricted mode.
+    "security.workspace.trust.untrustedFiles": "open",
+
+    // Reuse the last window size for new windows.
+    "window.newWindowDimensions": "inherit",
+
+    // Preserve whitespace differences in diff views.
+    "diffEditor.ignoreTrimWhitespace": false,
+
+    // Disable workspace trust prompts entirely.
+    "security.workspace.trust.enabled": false,
+
+    // Never search parent folders for git repositories automatically.
+    "git.openRepositoryInParentFolders": "never",
+
+    // Ignore git submodules unless opened explicitly.
+    "git.detectSubmodules": false,
+
+    // Keep new editors out of preview mode so they stay pinned.
+    "workbench.editor.enablePreview": false,
+
+    // Zoom the entire UI in by one level.
+    "window.zoomLevel": 1,
+
+    // Turn off sticky scroll headers in editors.
+    "editor.stickyScroll.enabled": false,
+
+    // Collapse unchanged regions in the diff editor.
+    "diffEditor.hideUnchangedRegions.enabled": true,
+
+    // Forward ports using both automatic and prompted detection.
+    "remote.autoForwardPortsSource": "hybrid",
+}

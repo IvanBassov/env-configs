@@ -1,0 +1,69 @@
+[pull]
+        # Refuse non-fast-forward pulls; protects history cleanliness.
+        ff = only
+
+[color]
+        # Auto-enable colorized output when the terminal supports it.
+        ui = auto
+
+[alias]
+        # git lol is a non-standard but highly useful alias - a prettier log view.
+
+        # Log with relative dates (e.g., "3 days ago").
+        lol = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+
+        # Log with absolute dates in YYYY-MM-DD format.
+        lold = log --graph --pretty=format:'%Cred%h%Creset %Cgreen(%cs)%C(yellow)%d%Creset %s %C(bold blue)<%an>%Creset' --abbrev-commit
+
+        # Trimmed graph view using built-in formatting.
+        lol2 = log --oneline --graph --decorate
+
+        # Show all refs with their tip commits highlighted.
+        lol3 = log --all --graph --decorate --oneline --simplify-by-decoration
+
+        # Short alias for status.
+        st = status
+
+        # Replace the last commit with an identical one stamped with current author/time.
+        touch = commit --amend --reset-author --no-edit
+
+        # Amend the previous commit, editing its message or contents.
+        amend = commit --amend
+
+        # Switch shortcuts.
+        swi = switch
+        swim = switch master
+
+        # Hard-reset HEAD to a ref, e.g.:
+        #   git hreset master
+        #   git hreset bitbucket/my-branch
+        hreset = reset --hard
+
+        # Branch list sorted by last commit date instead of name.
+        br = branch --sort=-committerdate
+
+        # Show only filenames that differ between commits.
+        df = diff --name-only
+
+        # Diff against the merge-base of the two refs.
+        diff-mb = diff --merge-base
+        df-mb = df --merge-base
+
+        vsdiff = difftool -t code
+
+# Use VSCode as a diff and merge tool
+# code -n opens a new session of Visual Studio Code instead of restoring the previous one
+
+[difftool "code"]
+        cmd = code -n --wait --diff $LOCAL $REMOTE
+
+[mergetool "code"]
+        cmd = code -n --wait $MERGES
+
+# Set VSCode as the default diff and merge tool
+
+[diff]
+        tool = code
+
+[merge]
+        tool = code
